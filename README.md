@@ -115,6 +115,7 @@ My everyday progress of DSA in c++
 | [0410-split-array-largest-sum](https://github.com/rahi4403/DSA-progress/tree/master/0410-split-array-largest-sum) |
 | [0496-next-greater-element-i](https://github.com/rahi4403/DSA-progress/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/rahi4403/DSA-progress/tree/master/0503-next-greater-element-ii) |
+| [0622-design-circular-queue](https://github.com/rahi4403/DSA-progress/tree/master/0622-design-circular-queue) |
 | [0704-binary-search](https://github.com/rahi4403/DSA-progress/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rahi4403/DSA-progress/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/rahi4403/DSA-progress/tree/master/0867-transpose-matrix) |
@@ -302,6 +303,7 @@ My everyday progress of DSA in c++
 | [0206-reverse-linked-list](https://github.com/rahi4403/DSA-progress/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/rahi4403/DSA-progress/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/rahi4403/DSA-progress/tree/master/0445-add-two-numbers-ii) |
+| [0622-design-circular-queue](https://github.com/rahi4403/DSA-progress/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/rahi4403/DSA-progress/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -327,4 +329,9 @@ My everyday progress of DSA in c++
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/rahi4403/DSA-progress/tree/master/0155-min-stack) |
+| [0622-design-circular-queue](https://github.com/rahi4403/DSA-progress/tree/master/0622-design-circular-queue) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/rahi4403/DSA-progress/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
