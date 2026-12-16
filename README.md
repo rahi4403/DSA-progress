@@ -109,6 +109,7 @@ My everyday progress of DSA in c++
 | [0189-rotate-array](https://github.com/rahi4403/DSA-progress/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/rahi4403/DSA-progress/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/rahi4403/DSA-progress/tree/master/0217-contains-duplicate) |
+| [0239-sliding-window-maximum](https://github.com/rahi4403/DSA-progress/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rahi4403/DSA-progress/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/rahi4403/DSA-progress/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/rahi4403/DSA-progress/tree/master/0283-move-zeroes) |
@@ -265,6 +266,7 @@ My everyday progress of DSA in c++
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/rahi4403/DSA-progress/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/rahi4403/DSA-progress/tree/master/0567-permutation-in-string) |
 ## Enumeration
 |  |
@@ -325,6 +327,7 @@ My everyday progress of DSA in c++
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/rahi4403/DSA-progress/tree/master/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/rahi4403/DSA-progress/tree/master/0239-sliding-window-maximum) |
 ## Design
 |  |
 | ------- |
@@ -333,5 +336,14 @@ My everyday progress of DSA in c++
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/rahi4403/DSA-progress/tree/master/0239-sliding-window-maximum) |
 | [0622-design-circular-queue](https://github.com/rahi4403/DSA-progress/tree/master/0622-design-circular-queue) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/rahi4403/DSA-progress/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/rahi4403/DSA-progress/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
