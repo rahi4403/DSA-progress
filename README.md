@@ -280,6 +280,7 @@ My everyday progress of DSA in c++
 |  |
 | ------- |
 | [0079-word-search](https://github.com/rahi4403/DSA-progress/tree/master/0079-word-search) |
+| [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
 ## Hamiltonian Path
 |  |
 | ------- |
@@ -346,4 +347,16 @@ My everyday progress of DSA in c++
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/rahi4403/DSA-progress/tree/master/0239-sliding-window-maximum) |
+## Tree
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
