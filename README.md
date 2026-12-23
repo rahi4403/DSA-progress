@@ -72,6 +72,7 @@ My everyday progress of DSA in c++
 | [0268-missing-number](https://github.com/rahi4403/DSA-progress/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/rahi4403/DSA-progress/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/rahi4403/DSA-progress/tree/master/0567-permutation-in-string) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/rahi4403/DSA-progress/tree/master/3120-count-the-number-of-special-characters-i) |
 ## String
 |  |
@@ -228,6 +229,7 @@ My everyday progress of DSA in c++
 | [0268-missing-number](https://github.com/rahi4403/DSA-progress/tree/master/0268-missing-number) |
 | [0905-sort-array-by-parity](https://github.com/rahi4403/DSA-progress/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/rahi4403/DSA-progress/tree/master/0977-squares-of-a-sorted-array) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1552-magnetic-force-between-two-balls](https://github.com/rahi4403/DSA-progress/tree/master/1552-magnetic-force-between-two-balls) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/rahi4403/DSA-progress/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Greedy
@@ -283,6 +285,7 @@ My everyday progress of DSA in c++
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0110-balanced-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Hamiltonian Path
 |  |
 | ------- |
@@ -355,12 +358,14 @@ My everyday progress of DSA in c++
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0110-balanced-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0110-balanced-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
@@ -369,4 +374,5 @@ My everyday progress of DSA in c++
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 <!---LeetCode Topics End-->
