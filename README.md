@@ -284,6 +284,7 @@ My everyday progress of DSA in c++
 | [0079-word-search](https://github.com/rahi4403/DSA-progress/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0110-balanced-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Hamiltonian Path
@@ -357,6 +358,7 @@ My everyday progress of DSA in c++
 | ------- |
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0110-balanced-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
@@ -364,6 +366,7 @@ My everyday progress of DSA in c++
 | ------- |
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0110-balanced-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## DP on Trees
@@ -375,4 +378,12 @@ My everyday progress of DSA in c++
 | ------- |
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
