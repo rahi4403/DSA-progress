@@ -56,6 +56,7 @@ My everyday progress of DSA in c++
 ## Divide and Conquer
 |  |
 | ------- |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rahi4403/DSA-progress/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0191-number-of-1-bits](https://github.com/rahi4403/DSA-progress/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rahi4403/DSA-progress/tree/master/0240-search-a-2d-matrix-ii) |
 ## Hash Table
@@ -64,6 +65,7 @@ My everyday progress of DSA in c++
 | [0001-two-sum](https://github.com/rahi4403/DSA-progress/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/rahi4403/DSA-progress/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/rahi4403/DSA-progress/tree/master/0037-sudoku-solver) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rahi4403/DSA-progress/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/rahi4403/DSA-progress/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/rahi4403/DSA-progress/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rahi4403/DSA-progress/tree/master/0142-linked-list-cycle-ii) |
@@ -106,6 +108,7 @@ My everyday progress of DSA in c++
 | [0084-largest-rectangle-in-histogram](https://github.com/rahi4403/DSA-progress/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/rahi4403/DSA-progress/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/rahi4403/DSA-progress/tree/master/0088-merge-sorted-array) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rahi4403/DSA-progress/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0136-single-number](https://github.com/rahi4403/DSA-progress/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/rahi4403/DSA-progress/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/rahi4403/DSA-progress/tree/master/0204-count-primes) |
@@ -359,6 +362,7 @@ My everyday progress of DSA in c++
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rahi4403/DSA-progress/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0110-balanced-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0337-house-robber-iii](https://github.com/rahi4403/DSA-progress/tree/master/0337-house-robber-iii) |
@@ -368,6 +372,7 @@ My everyday progress of DSA in c++
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rahi4403/DSA-progress/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0110-balanced-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0337-house-robber-iii](https://github.com/rahi4403/DSA-progress/tree/master/0337-house-robber-iii) |
