@@ -77,6 +77,7 @@ My everyday progress of DSA in c++
 | [0496-next-greater-element-i](https://github.com/rahi4403/DSA-progress/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/rahi4403/DSA-progress/tree/master/0567-permutation-in-string) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rahi4403/DSA-progress/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/rahi4403/DSA-progress/tree/master/3120-count-the-number-of-special-characters-i) |
 ## String
 |  |
@@ -295,6 +296,7 @@ My everyday progress of DSA in c++
 | [0337-house-robber-iii](https://github.com/rahi4403/DSA-progress/tree/master/0337-house-robber-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rahi4403/DSA-progress/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Hamiltonian Path
 |  |
 | ------- |
@@ -372,6 +374,7 @@ My everyday progress of DSA in c++
 | [0337-house-robber-iii](https://github.com/rahi4403/DSA-progress/tree/master/0337-house-robber-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rahi4403/DSA-progress/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Tree
 |  |
 | ------- |
@@ -383,6 +386,7 @@ My everyday progress of DSA in c++
 | [0337-house-robber-iii](https://github.com/rahi4403/DSA-progress/tree/master/0337-house-robber-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rahi4403/DSA-progress/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## DP on Trees
 |  |
 | ------- |
@@ -393,6 +397,7 @@ My everyday progress of DSA in c++
 | ------- |
 | [0100-same-tree](https://github.com/rahi4403/DSA-progress/tree/master/0100-same-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rahi4403/DSA-progress/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Lifting
 |  |
 | ------- |
