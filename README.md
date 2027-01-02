@@ -377,6 +377,7 @@ My everyday progress of DSA in c++
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0337-house-robber-iii](https://github.com/rahi4403/DSA-progress/tree/master/0337-house-robber-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/rahi4403/DSA-progress/tree/master/0700-search-in-a-binary-search-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rahi4403/DSA-progress/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Tree
@@ -390,6 +391,7 @@ My everyday progress of DSA in c++
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0337-house-robber-iii](https://github.com/rahi4403/DSA-progress/tree/master/0337-house-robber-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0543-diameter-of-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/rahi4403/DSA-progress/tree/master/0700-search-in-a-binary-search-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rahi4403/DSA-progress/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## DP on Trees
@@ -411,4 +413,8 @@ My everyday progress of DSA in c++
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rahi4403/DSA-progress/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/rahi4403/DSA-progress/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
